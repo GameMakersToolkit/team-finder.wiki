@@ -33,7 +33,7 @@ Normally hosting a static JS site is free or very cheap - you shouldn't need to 
 
 The following screenshots show how to host the UI using DigitalOcean, which is free.
 
-<screenshot></screenshot>
+// screenshot here
 
 
 ### Hosting The API (cost: \~$5/month)
@@ -46,7 +46,7 @@ The app doesn't need to perform a lot of computationally-heavy work and is reaso
 
 (The 2022 GMTK game jam used the cheapest option from DigitalOcean for the API at $5/month, although other providers like AWS charge per hour used instead of a fixed monthly cost, which may work out cheaper for you.)
 
-<screenshot></screenshot>
+// screenshot here
 
 
 ### (Not) Hosting The Database
@@ -57,6 +57,7 @@ You'll also need a MongoDB instance for the API to save/retrieve data for the Te
 
 You shouldn't need to do any customisation to your database in order to run the Team Finder, the API will automatically create any collections it needs when running.
 
+// screenshot here
 
 ### (Optional but highly recommended) Managing Your Domain
 
@@ -68,6 +69,8 @@ If you are able to buy a domain (or acquire a subdomain for your existing domain
 * If your hosting provider has given you a domain (like a regular web address, `https://something.somewhere.com`), you'll need to create an *CNAME Record* to point your domain to your UI.
 
 When this has been done correctly (and you've waited a few hours for the DNS settings to propagate), you'll have your UI visible under your lovely domain name!
+
+// screenshot here
 
 ## Configuring The UI/API
 
