@@ -74,6 +74,8 @@ When this has been done correctly (and you've waited a few hours for the DNS set
 
 ## Configuring The UI/API
 
+**If you've been following this guide step-by-step then by this point you should have a UI and API created in your hosting provider of choice. They likely look very broken at this stage (which is fine!), as you'll need to configure them as described below.**
+
 The UI and API both use 'environment variables' to allow you to customise how they behave. This is what lets you host your own Team Finder app without having to change URLs/passwords/user IDs in the codebase manually.
 
 This is a list of the environment variables you'll need to set for the UI and API, and what they do:
