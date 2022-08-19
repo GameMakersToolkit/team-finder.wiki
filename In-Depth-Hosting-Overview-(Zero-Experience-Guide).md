@@ -3,7 +3,7 @@ This page provides a brief overview on how to host each part of the Team Finder 
 If you're looking for a quick start walkthrough guide to hosting your own Team Finder application, see [our step-by-step guide to hosting the Team Finder in DigitalOcean here].
 
 
-## (Optional) What Does 'Hosting' Even Mean?
+## What Does 'Hosting' Even Mean?
 
 The Team Finder project you see here on GitHub is just the code of the applications. In order to run your own Team Finder you'll need to run your own version of the app on a server somewhere. Running the code of an application on a server somewhere is called "hosting" that application. 
 
