@@ -1,0 +1,40 @@
+# Hosting Quickstart
+
+To run the Team Finder, you'll need to host an instance of the UI and API, and have access to a MongoDB (either self-hosted or managed). See LINK for details on how to do this if you've never hosted an application before.
+
+## Hosting the UI
+
+The UI builds down to a static site by running `npm run build`.
+
+It uses the following environment variables:
+
+### Required
+- `VITE_API_URL` (e.g. `https://your-api.example.com`), used to make API requests for data to/from the API
+
+### Optional
+- `VITE_SENTRY_DSN`, used for UI monitoring if you have a Sentry.io account
+
+
+## Hosting the API
+
+The API can be run from the `./api/Dockerfile` as a Docker container, or manually built and run by `gradle` targeting `./api/build.gradle.kts` if you prefer.
+
+
+It uses the following environment variables:
+
+### Required:
+
+- `API_URL` (the same value as `VITE_API_URL` above), used internally during the 'Login with Discord' flow
+- `UI_URL` (e.g. `https://your-ui.example.com`), used internally during the 'Login with Discord' flow
+- DATABASE_URL (any value MongoDB connection string, in the format `mongodb://username:password@host/admin` or `mongodb+srv://username:password@host/admin?...`)
+- `ADMIN_DISCORD_IDS`, a comma-separated list of the Discord IDs for admin-level users of the system (admin users can remove posts and ban users from your Team Finder)
+- `DISCORD_CLIENT_ID`, the client ID of your Discord application (required for the 'Login with Discord' flow)
+- `DISCORD_CLIENT_SECRET`, the client secret of your Discord application (required for the 'Login with Discord' flow)
+
+For more information on setting up a Discord Application, see https://discord.com/developers/docs/game-sdk/applications
+
+
+### Optional:
+
+
+- `DISCORD_BOT_TOKEN`, if you want to enable the 'Discord ping' feature as a fallback mechanism for allowing users to get in touch if the 'Message with Discord' feature doesn't work
