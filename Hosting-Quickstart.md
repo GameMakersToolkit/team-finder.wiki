@@ -26,7 +26,7 @@ It uses the following environment variables:
 
 - `API_URL` (the same value as `VITE_API_URL` above), used internally during the 'Login with Discord' flow
 - `UI_URL` (e.g. `https://your-ui.example.com`), used internally during the 'Login with Discord' flow
-- DATABASE_URL (any value MongoDB connection string, in the format `mongodb://username:password@host/admin` or `mongodb+srv://username:password@host/admin?...`)
+- `DATABASE_URL` (any value MongoDB connection string, in the format `mongodb://username:password@host/admin` or `mongodb+srv://username:password@host/admin?...`)
 - `ADMIN_DISCORD_IDS`, a comma-separated list of the Discord IDs for admin-level users of the system (admin users can remove posts and ban users from your Team Finder)
 - `DISCORD_CLIENT_ID`, the client ID of your Discord application (required for the 'Login with Discord' flow)
 - `DISCORD_CLIENT_SECRET`, the client secret of your Discord application (required for the 'Login with Discord' flow)
