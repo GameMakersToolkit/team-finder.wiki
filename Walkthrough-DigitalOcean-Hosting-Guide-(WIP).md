@@ -6,7 +6,10 @@ This page is a step-by-step guide for setting up and configuring the entire Team
 
 - Create a DigitalOcean account
 - Create a Github account
-- Fork the Team Finder
+## Fork the Team Finder
+
+This lets you make changes to the UI. You don't need to make changes to anything else if you don't want to.
+
 - Make any changes you 
 
 # Creating the apps
@@ -69,6 +72,38 @@ The first time DigitalOcean builds your apps it'll take a little while to build 
 When the app has built, you can view your page! Only some of it will work - the login and search parts are broken until we've created the API - but you should see something now! Take a note of the URL of your UI, as you'll need it in a minute.
 
 ## Creating the API
+
+### 1. Create App Resource
+
+![image](https://user-images.githubusercontent.com/13312237/185608175-01ad2e6d-3ead-4f39-9f8e-dbf6e4cb35de.png)
+
+'Edit Plan' to pick a cheaper option:
+
+![image](https://user-images.githubusercontent.com/13312237/185608542-316e6a18-bca8-4f04-b6ab-9ab9d59ab951.png)
+
+Choose the most basic option, you don't need much:
+
+![image](https://user-images.githubusercontent.com/13312237/185608573-ce4967ee-df97-4665-9572-23493db8f1ca.png)
+
+
+
+### 2. Environment Variables
+### 3. App Info
+### 4. Review
+### 5. Take A Note
+
+URL to take back 
+
+
+## Creating the DB
+
+### 1. Create App Resource
+### 2. Environment Variables
+### 3. App Info
+### 4. Review
+### 5. Take A Note
+
+URL to take back 
 
 # Configuring the apps
 
