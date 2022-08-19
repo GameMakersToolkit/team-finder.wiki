@@ -1,4 +1,4 @@
-To run the Team Finder, you'll need to host an instance of the UI and API, and have access to a MongoDB (either self-hosted or managed). See LINK for details on how to do this if you've never hosted an application before.
+To run the Team Finder, you'll need to host an instance of the UI and API, and have access to a MongoDB (either self-hosted or managed). See [our In-Depth Hosting Overview](https://github.com/GameMakersToolkit/team-finder/wiki/In-Depth-Hosting-Overview-(Zero-Experience-Guide)) for details on how to do this if you've never hosted an application before.
 
 ## Hosting the UI
 
