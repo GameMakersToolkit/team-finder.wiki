@@ -27,9 +27,10 @@ You'll want to host the UI as a 'static site' or NAME, which means your hosting 
 
 Normally hosting a static JS site is free or very cheap - you shouldn't need to pay very much for this at all, considering all of the work is done in the user's browser (and so there is minimal processing cost to your hosting provider). 
 
-The following screenshots show how to host the UI using DigitalOcean, which is free.
+The following screenshots show how to host the UI using DigitalOcean, which is free. See [this link](https://github.com/GameMakersToolkit/team-finder/wiki/Walkthrough-DigitalOcean-Hosting-Guide-(WIP)#1-create-app-resource) for more details on how to set this up.
 
-// screenshot here
+![image](https://user-images.githubusercontent.com/13312237/185609449-02a01b80-8803-4c53-b4f1-af75de405fb1.png)
+![image](https://user-images.githubusercontent.com/13312237/185609499-746cf8ce-5464-46bc-ab87-f24a8acefd17.png)
 
 
 ### Hosting The API (cost: \~$5/month)
@@ -42,7 +43,10 @@ The app doesn't need to perform a lot of computationally-heavy work and is reaso
 
 (The 2022 GMTK game jam used the cheapest option from DigitalOcean for the API at $5/month, although other providers like AWS charge per hour used instead of a fixed monthly cost, which may work out cheaper for you.)
 
-// screenshot here
+The following screenshots show how to host the API using DigitalOcean, which automatically uses the Dockerfile to create a Docker container. See [this link](https://github.com/GameMakersToolkit/team-finder/wiki/Walkthrough-DigitalOcean-Hosting-Guide-(WIP)#1-create-app-resource-1) for more details on how to set this up.
+
+![image](https://user-images.githubusercontent.com/13312237/185609639-f7414353-ac37-4ea4-b311-0266fe15c0e6.png)
+![image](https://user-images.githubusercontent.com/13312237/185609860-c0aaef69-53e9-4e9b-9764-4170d5256b76.png)
 
 
 ### (Not) Hosting The Database
