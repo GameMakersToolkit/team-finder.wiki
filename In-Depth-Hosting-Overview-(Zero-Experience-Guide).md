@@ -1,10 +1,6 @@
-```
-This page is a work in progress and should not be followed until completed.
-```
+This page provides a brief overview on how to host each part of the Team Finder application. If you're comfortable with how to host applications, use [our Hosting Quickstart](https://github.com/GameMakersToolkit/team-finder/wiki/Hosting-Quickstart) to get started; otherwise, "What Does 'Hosting' Even Mean?" contains some introductory info about how to go from code to running website.
 
-This page provides a brief overview on how to host each part of the Team Finder application. If you're comfortable with how to host applications, skip to "What Do I Need To Host?" to get started; otherwise, "What Does 'Hosting' Even Mean?" contains some introductory info about how to go from code to running website.
-
-If you're looking for a quick start walkthrough guide to hosting your own Team Finder application, see [our walkthrough guide to hosting the Team Finder in DigitalOcean here].
+If you're looking for a quick start walkthrough guide to hosting your own Team Finder application, see [our step-by-step guide to hosting the Team Finder in DigitalOcean here].
 
 
 ## (Optional) What Does 'Hosting' Even Mean?
@@ -78,12 +74,4 @@ When this has been done correctly (and you've waited a few hours for the DNS set
 
 The UI and API both use 'environment variables' to allow you to customise how they behave. This is what lets you host your own Team Finder app without having to change URLs/passwords/user IDs in the codebase manually.
 
-This is a list of the environment variables you'll need to set for the UI and API, and what they do:
-
-### UI Config
-
-- `UI Field 1`: This value does _x_. Example value: `UI Value 1`
-
-### API Config
-
-- `API Field 1`: This value does _y_. Example value: `API Value 1`
+The [Hosting Quickstart guide](https://github.com/GameMakersToolkit/team-finder/wiki/Hosting-Quickstart) has details of what environment variables you need to set for your Team Finder to function. Your hosting provider should have a section for setting environment variables for each app.
