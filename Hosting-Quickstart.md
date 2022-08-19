@@ -20,7 +20,7 @@ The API can be run from the `./api/Dockerfile` as a Docker container, or manuall
 
 It uses the following environment variables:
 
-### Required:
+### Required
 
 - `API_URL` (the same value as `VITE_API_URL` above), used internally during the 'Login with Discord' flow
 - `UI_URL` (e.g. `https://your-ui.example.com`), used internally during the 'Login with Discord' flow
@@ -32,7 +32,7 @@ It uses the following environment variables:
 For more information on setting up a Discord Application, see https://discord.com/developers/docs/game-sdk/applications
 
 
-### Optional:
+### Optional
 
 
 - `DISCORD_BOT_TOKEN`, if you want to enable the 'Discord ping' feature as a fallback mechanism for allowing users to get in touch if the 'Message with Discord' feature doesn't work
