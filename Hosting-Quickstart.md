@@ -1,5 +1,3 @@
-# Hosting Quickstart
-
 To run the Team Finder, you'll need to host an instance of the UI and API, and have access to a MongoDB (either self-hosted or managed). See LINK for details on how to do this if you've never hosted an application before.
 
 ## Hosting the UI
