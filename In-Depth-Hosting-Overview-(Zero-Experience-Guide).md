@@ -24,6 +24,8 @@ In order to stylise the Team Finder to your needs (using your branding, colour s
 
 In the example screenshots below, the GitHub user WillDotWhite has forked the `GameMakersToolkit/team-finder` into their own repository called `your-team-finder-fork` (but you can call it whatever you like).
 
+For more information on forking, see [the GitHub guide here](https://docs.github.com/en/get-started/quickstart/fork-a-repo).
+
 ### Hosting The UI (cost: free)
 
 The UI builds down to a static site by running `npm run build`.
