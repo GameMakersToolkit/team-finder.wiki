@@ -18,6 +18,11 @@ The Team Finder application has three core components:
 
 For personal preference, this guide has been written where each component has been hosted separately - it is normally easier to configure a hosting provider to host 1) a static JS site and 2) a Docker container as two distinct applications, than it is to host both applications at once.
 
+## What Code Do I Use?
+
+In order to stylise the Team Finder to your needs (using your branding, colour scheme, primary language etc), you'll want to 'fork' the Team Finder repository and have your own copy. You can then make changes to the Team Finder - mostly you'll want to change the UI - and then _that_ forked copy of the code is what you'll put onto a server somewhere.
+
+In the example screenshots below, the GitHub user WillDotWhite has forked the `GameMakersToolkit/team-finder` into their own repository called `your-team-finder-fork` (but you can call it whatever you like).
 
 ### Hosting The UI (cost: free)
 
