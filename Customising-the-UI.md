@@ -9,10 +9,12 @@ colors: {
   darkbg: colors.neutral["800"],
   lightbg: colors.gray["600"],
   'lightbg-highlight': colors.gray["500"],
-  primary: "#ff680a",
-  'primary-highlight': "#cc570a", // You can also use custom colours with their hex colour definition
   accent1: colors.fuchsia["500"],
   accent2: colors.yellow["500"],
+
+  // You can also use custom colours with their hex colour definition
+  primary: "#ff680a",
+  'primary-highlight': "#cc570a",
 }
 ```
 
