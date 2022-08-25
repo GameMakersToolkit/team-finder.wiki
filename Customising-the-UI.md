@@ -13,7 +13,8 @@ colors: {
   'primary-highlight': "#cc570a", // You can also use custom colours with their hex colour definition
   accent1: colors.fuchsia["500"],
   accent2: colors.yellow["500"],
-},```
+}
+```
 
 ## Images
 
