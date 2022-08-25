@@ -13,7 +13,7 @@ This page is a step-by-step guide for setting up and configuring the entire Team
 
 [Click here to create your own Team Finder fork](https://github.com/GameMakersToolkit/team-finder/fork). This creates a copy of the Team Finder project in your GitHub profile, which you can customise for your project.
 
-Make any changes you want to the UI (see GUIDE_TO_BE_WRITTEN).
+Make any changes you want to the UI (see [our quick guide to customising your Team Finder UI](https://github.com/GameMakersToolkit/team-finder/wiki/Customising-the-UI)).
 
 # Creating the apps
 
