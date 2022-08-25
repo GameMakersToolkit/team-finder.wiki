@@ -4,13 +4,16 @@ This page is a step-by-step guide for setting up and configuring the entire Team
 
 # Getting started
 
-- Create a DigitalOcean account
-- Create a Github account
+- [Create a Github account](https://github.com/join)
+  - You'll need this to fork and personalise the Team Finder 
+- [Create a DigitalOcean account](https://www.digitalocean.com/)
+  - This is the website you'll pay to host your Team Finder app components
+
 ## Fork the Team Finder
 
-This lets you make changes to the UI. You don't need to make changes to anything else if you don't want to.
+[Click here to create your own Team Finder fork](https://github.com/GameMakersToolkit/team-finder/fork). This creates a copy of the Team Finder project in your GitHub profile, which you can customise for your project.
 
-- Make any changes you 
+Make any changes you want to the UI (see GUIDE_TO_BE_WRITTEN).
 
 # Creating the apps
 
