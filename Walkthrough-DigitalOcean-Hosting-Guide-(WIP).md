@@ -9,6 +9,9 @@ The front end of the website and the database can be hosted for free, so followi
   - You'll need this to fork and personalise the Team Finder 
 - [Create a DigitalOcean account](https://www.digitalocean.com/)
   - This is the website you'll pay to host your Team Finder app components
+- [Create a Discord Application](https://discord.com/developers/applications)
+  - Your application is what the 'Login with Discord' logic uses
+  - We'll configure this in this document
 
 ## Fork the Team Finder
 
@@ -16,7 +19,7 @@ The front end of the website and the database can be hosted for free, so followi
 
 Make any changes you want to the UI (see [our quick guide to customising your Team Finder UI](https://github.com/GameMakersToolkit/team-finder/wiki/Customising-the-UI)).
 
-# Creating the apps
+# Creating the Team Finder Components
 
 ## Creating the DB
 
@@ -41,6 +44,7 @@ Just make sure to confirm you're paying for the free tier when you click 'Create
 ![image](https://user-images.githubusercontent.com/13312237/186912783-df368b8c-49b6-4b9a-8e90-4f3cfc318407.png)
 
 ### Configuring The Cluster
+You'll need to create a database and user - MongoDB Atlas will guide you through this. For simplicity, use a username/password to login. Make sure you take a note of these, as you'll need them later!
 
 MongoDB Atlas limits who can access your database by their IP address. After you create your API, you'll need to come back and allow it access to the database.
 
@@ -49,6 +53,71 @@ MongoDB Atlas limits who can access your database by their IP address. After you
 Once your database is set up, create your database ready for your API to connect later on:
 
 ![image](https://user-images.githubusercontent.com/13312237/186913851-e10eca9d-04e9-408c-be24-310057e31a47.png)
+
+### Take A Note
+
+We need to get the connection URL for the database. Find your database, and click 'Connect':
+
+<img width="777" alt="image" src="https://user-images.githubusercontent.com/13312237/186915562-b9488eda-ec8c-4f2a-b3b2-3d2c98ac80f3.png">
+
+Choose 'Connect your application', and set the settings to `Java` and whatever the latest version is:
+
+<img width="767" alt="image" src="https://user-images.githubusercontent.com/13312237/186915718-8b9fb270-cb34-4e79-a00e-a85ce1ab76e2.png">
+
+Copy this value somewhere - once you've set the username and password for your DB user, this is your `DATABASE_URL` which you'll need later.
+
+
+## Creating the API
+
+### 1. Create App Resource
+
+We provide a Docker image of the API for you to use, to simplify setup slightly. Create a resource from Docker Hub, and use the repository `gamemakerstoolkit/team-finder`:
+
+![image](https://user-images.githubusercontent.com/13312237/186914218-56dded6a-8500-4262-a7f9-2e72b1c45ef5.png)
+
+By default, DigitalOcean will use a more powerful server for Web Service applications, so click 'Edit Plan' and pick a cheaper option:
+
+![image](https://user-images.githubusercontent.com/13312237/185608542-316e6a18-bca8-4f04-b6ab-9ab9d59ab951.png)
+
+Choose the most basic option, you don't need much:
+
+![image](https://user-images.githubusercontent.com/13312237/185608573-ce4967ee-df97-4665-9572-23493db8f1ca.png)
+
+### 2. Environment Variables
+
+Go to your App Settings to add the environment variables for the API. You won't know all of them for now, so for the API and UI URLs we're going to put in a dummy value which we'll change later.
+
+You'll need to add:
+
+```
+API_URL=http://api.example.com
+UI_URL=http://ui.example.com
+DATABASE_URL=mongodb+srv://...
+ADMIN_DISCORD_IDS=comma-separated-list-id-discord-ids
+DISCORD_CLIENT_ID=your-discord-app-client-id
+DISCORD_CLIENT_SECRET=your-discord-app-client-secret
+```
+
+### 3. App Info
+
+The App Info section shows you the setup of your app, including the randomly generated app name ('monkfish-app' in this picture). Click 'Edit' and rename it to something useful like 'team-finder-api':
+
+![image](https://user-images.githubusercontent.com/13312237/186914673-12cc5606-5891-4091-b2a9-5dda69313397.png)
+
+![image](https://user-images.githubusercontent.com/13312237/186914687-e0e87aa5-10f4-435c-9aa3-75cb204ab5b9.png)
+
+
+### 4. Review
+
+There's no getting around the fact that the API will host money to host. Hopefully $5/month is enough that you/your community can make it work!
+
+![image](https://user-images.githubusercontent.com/13312237/186914837-dde4d615-8f31-45b0-8001-8d2a126903b7.png)
+
+If your monthly cost is higher than this, it's likely that you're on the wrong plan or using a more powerful server - go back to the Create Resource stage to amend this. You really don't need anything more powerful than the basic box, unless you're expecting a _huge_ amount of traffic (and you can always add more power to the machines after you've created them anyway!)
+
+### 5. Take A Note
+
+Once the app has finished building, you'll get a URL for the API along the lines of `https://team-finder-api-akf001.ondigitalocean.app`. Go back to the environment variables and update the `API_URL` with this value.
 
 
 ## Creating the UI
@@ -86,7 +155,15 @@ Click 'Back' and progress to the next step.
 
 ### 2. Environment Variables
 
-We're creating the UI first, so you won't be able to fill in the environment variables for the UI just yet. We'll come back to this step later.
+Go to your App Settings to add the environment variables for the UI. You'll need to add:
+
+```
+VITE_API_URL=https://team-finder-api-url-from-above.ondigitalocean.app
+VITE_DISCORD_NAME='Your Discord Community Name'
+VITE_DISCORD_INVITE_URL=https://discord.gg/your-discord-invite-url
+VITE_JAM_NAME='Name Of Your Game Jam'
+VITE_JAM_URL=https://itch.io/jam/...
+```
 
 ### 3. App Info
 
@@ -106,50 +183,4 @@ When you're ready, click 'Create Resources'.
 
 The first time DigitalOcean builds your apps it'll take a little while to build - it's normal to take up to ~5 minutes. That's nothing to worry about.
 
-When the app has built, you can view your page! Only some of it will work - the login and search parts are broken until we've created the API - but you should see something now! Take a note of the URL of your UI, as you'll need it in a minute.
-
-## Creating the API
-
-### 1. Create App Resource
-
-We provide a Docker image of the API for you to use, to simplify setup slightly. Create a resource from Docker Hub, and use the repository `gamemakerstoolkit/team-finder`:
-
-![image](https://user-images.githubusercontent.com/13312237/186914218-56dded6a-8500-4262-a7f9-2e72b1c45ef5.png)
-
-By default, DigitalOcean will use a more powerful server for Web Service applications, so click 'Edit Plan' and pick a cheaper option:
-
-![image](https://user-images.githubusercontent.com/13312237/185608542-316e6a18-bca8-4f04-b6ab-9ab9d59ab951.png)
-
-Choose the most basic option, you don't need much:
-
-![image](https://user-images.githubusercontent.com/13312237/185608573-ce4967ee-df97-4665-9572-23493db8f1ca.png)
-
-### 2. Environment Variables
-
-TODO
-
-### 3. App Info
-
-The App Info section shows you the setup of your app, including the randomly generated app name ('monkfish-app' in this picture). Click 'Edit' and rename it to something useful like 'team-finder-api':
-
-![image](https://user-images.githubusercontent.com/13312237/186914673-12cc5606-5891-4091-b2a9-5dda69313397.png)
-
-![image](https://user-images.githubusercontent.com/13312237/186914687-e0e87aa5-10f4-435c-9aa3-75cb204ab5b9.png)
-
-
-### 4. Review
-
-There's no getting around the fact that the API will host money to host. Hopefully $5/month is enough that you/your community can make it work!
-
-![image](https://user-images.githubusercontent.com/13312237/186914837-dde4d615-8f31-45b0-8001-8d2a126903b7.png)
-
-If your monthly cost is higher than this, it's likely that you're on the wrong plan or using a more powerful server - go back to the Create Resource stage to amend this. You really don't need anything more powerful than the basic box, unless you're expecting a _huge_ amount of traffic (and you can always add more power to the machines after you've created them anyway!)
-
-### 5. Take A Note
-
-URL to take back 
-
-
-# Configuring the apps
-
-TODO
+When the app has built, you can view your page! You'll have another `https://some-nonsense-here.ondigitalocean.app` URL for your UI, like the API did. Go back to the API and update the value of `UI_URL` to this new value!
