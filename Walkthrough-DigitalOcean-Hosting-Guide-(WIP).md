@@ -11,13 +11,18 @@ The front end of the website and the database can be hosted for free, so followi
   - This is the website you'll pay to host your Team Finder app components
 - [Create a Discord Application](https://discord.com/developers/applications)
   - Your application is what the 'Login with Discord' logic uses
-  - We'll configure this in this document
 
 ## Fork the Team Finder
 
 [Click here to create your own Team Finder fork](https://github.com/GameMakersToolkit/team-finder/fork). This creates a copy of the Team Finder project in your GitHub profile, which you can customise for your project.
 
 Make any changes you want to the UI (see [our quick guide to customising your Team Finder UI](https://github.com/GameMakersToolkit/team-finder/wiki/Customising-the-UI)).
+
+# Creating the Discord Application
+
+1. Click this link to [Create a new Discord Application](https://discord.com/developers/applications). 
+1. Under the `OAuth2` section in the sidebar, copy the client ID and client secret.
+1. Make a note of the 'Redirects' section on this page - we'll come back to it after we've created the API
 
 # Creating the Team Finder Components
 
@@ -119,6 +124,15 @@ If your monthly cost is higher than this, it's likely that you're on the wrong p
 
 Once the app has finished building, you'll get a URL for the API along the lines of `https://team-finder-api-akf001.ondigitalocean.app`. Go back to the environment variables and update the `API_URL` with this value.
 
+Secondly, you need the allowlist the IP address of your API in your database, in order for the API to be allowed to connect. Using your domain, open a terminal and run the following command:
+
+```
+ping your-team-finder-domain.ondigitalocean.app
+```
+
+You'll see something like `64 bytes from x.y.z.wL icmp_seq=...` - the four numbers are the IP address of your API. Copy this, and go back to MongoDB Atlas to update the allowed IP addresses under 'Network Access'.
+
+Finally, go back to your Discord Application page and add `https://your-team-finder-domain.ondigitalocean.app/callback` to the OAuth2 redirects section - this is what allows your users to login with your website.
 
 ## Creating the UI
 
