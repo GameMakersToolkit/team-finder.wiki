@@ -11,12 +11,9 @@ The front end of the website and the database can be hosted for free, so followi
   - This is the website you'll pay to host your Team Finder app components
 - [Create a Discord Application](https://discord.com/developers/applications)
   - Your application is what the 'Login with Discord' logic uses
-
-## Fork the Team Finder
-
-[Click here to create your own Team Finder fork](https://github.com/GameMakersToolkit/team-finder/fork). This creates a copy of the Team Finder project in your GitHub profile, which you can customise for your project.
-
-Make any changes you want to the UI (see [our quick guide to customising your Team Finder UI](https://github.com/GameMakersToolkit/team-finder/wiki/Customising-the-UI)).
+- [Fork the Team Finder project](https://github.com/GameMakersToolkit/team-finder/fork)
+  - This creates a copy of the Team Finder project in your GitHub profile, which you can customise for your project.
+  - Make any changes you want to the UI (see [our quick guide to customising your Team Finder UI](https://github.com/GameMakersToolkit/team-finder/wiki/Customising-the-UI)).
 
 # Creating the Discord Application
 
