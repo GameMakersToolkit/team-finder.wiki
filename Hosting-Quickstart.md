@@ -22,8 +22,7 @@ It uses the following environment variables:
 
 ## Hosting the API
 
-The API can be run from the `./api/Dockerfile` as a Docker container, or manually built and run by `gradle` targeting `./api/build.gradle.kts` if you prefer.
-
+The API can be run from the `./api/Dockerfile` as a Docker container.
 
 It uses the following environment variables:
 
