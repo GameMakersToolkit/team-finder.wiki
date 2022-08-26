@@ -1,6 +1,6 @@
 This page provides a brief overview on how to host each part of the Team Finder application. If you're comfortable with how to host applications, use [our Hosting Quickstart](https://github.com/GameMakersToolkit/team-finder/wiki/Hosting-Quickstart) to get started; otherwise, "What Does 'Hosting' Even Mean?" contains some introductory info about how to go from code to running website.
 
-If you're looking for a quick start walkthrough guide to hosting your own Team Finder application, see [our step-by-step guide to hosting the Team Finder in DigitalOcean here](https://github.com/GameMakersToolkit/team-finder/wiki/Walkthrough-DigitalOcean-Hosting-Guide-(WIP)).
+If you're looking for a quick start walkthrough guide to hosting your own Team Finder application, see [our step-by-step guide to hosting the Team Finder in DigitalOcean here](https://github.com/GameMakersToolkit/team-finder/wiki/Walkthrough-DigitalOcean-Hosting-Guide).
 
 
 ## What Does 'Hosting' Even Mean?
