@@ -1,5 +1,7 @@
 To run the Team Finder, you'll need to host an instance of the UI and API, and have access to a MongoDB (either self-hosted or managed). See [our In-Depth Hosting Overview](https://github.com/GameMakersToolkit/team-finder/wiki/In-Depth-Hosting-Overview-(Zero-Experience-Guide)) for details on how to do this if you've never hosted an application before.
 
+You'll also need a [Discord Application](https://discord.com/developers/applications) for the 'Login with Discord' functionality to work, and optionally a Discord Bot if you want to enable the back-up ping notification logic (for when a user cannot be directly messaged via Discord DMs).
+
 ## Hosting the UI
 
 The UI builds down to a static site by running `npm run build`.
