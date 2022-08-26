@@ -56,15 +56,19 @@ The following screenshots show how to host the API using DigitalOcean, which aut
 ![image](https://user-images.githubusercontent.com/13312237/185609860-c0aaef69-53e9-4e9b-9764-4170d5256b76.png)
 
 
-### (Not) Hosting The Database
+### (Not) Hosting The Database (cost: free)
 
-You'll also need a MongoDB instance for the API to save/retrieve data for the Team Finder to run. Hosting your own database is a bit of a hassle, so if you're reading this guide I'd recommend finding a 'managed MongoDB' service. This is where another company (AWS, DigitalOcean and so on) runs and maintains the database for you, and you manage the user accounts and who has access.
+You'll also need a MongoDB instance for the API to save/retrieve data for the Team Finder to run. Hosting your own database is a bit of a hassle, so if you're reading this guide I'd recommend finding a 'managed MongoDB' service. The easiest place to start is with the free tier offered by MongoDB Atlas.
 
 **Important note**: it is good security practice to lock down access to your database as much as possible. If your hosting provider allows you to restrict database access to certain IP addresses, you should absolutely do so in order to limit unwanted access.
 
 You shouldn't need to do any customisation to your database in order to run the Team Finder, the API will automatically create any collections it needs when running.
 
-// screenshot here
+![image](https://user-images.githubusercontent.com/13312237/186927510-8e5813d2-3967-44e4-ac09-748a42038dd8.png)
+
+![image](https://user-images.githubusercontent.com/13312237/186927535-79134ae6-936b-45ae-ac09-686310ab1faf.png)
+
+![image](https://user-images.githubusercontent.com/13312237/186927874-325a7745-c9c7-4aaf-963d-03deb19f603c.png)
 
 ### (Optional but highly recommended) Managing Your Domain
 
