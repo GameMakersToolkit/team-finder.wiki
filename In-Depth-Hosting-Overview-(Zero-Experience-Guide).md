@@ -81,7 +81,10 @@ If you are able to buy a domain (or acquire a subdomain for your existing domain
 
 When this has been done correctly (and you've waited a few hours for the DNS settings to propagate), you'll have your UI visible under your lovely domain name!
 
-// screenshot here
+For instance, this screenshots shows how to create a custom subdomain in Google Domains, which will use the UI you've created previously.
+
+<img width="790" alt="image" src="https://user-images.githubusercontent.com/13312237/186928768-6ebc7c55-a36d-4966-990b-e4d9db1780bd.png">
+
 
 ## Configuring The UI/API
 
