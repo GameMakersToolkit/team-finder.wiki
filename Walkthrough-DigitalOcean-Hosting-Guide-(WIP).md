@@ -19,6 +19,7 @@ The front end of the website and the database can be hosted for free, so followi
 
 1. Click this link to [Create a new Discord Application](https://discord.com/developers/applications). 
 1. Under the `OAuth2` section in the sidebar, copy the client ID and client secret.
+  - We'll need these values later when setting up the API
 1. Make a note of the 'Redirects' section on this page - we'll come back to it after we've created the API
 
 # Creating the Team Finder Components
