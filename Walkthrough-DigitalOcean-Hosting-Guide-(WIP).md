@@ -1,6 +1,7 @@
-This page is a step-by-step guide for setting up and configuring the entire Team Finder application in DigitalOcean.
+This page is a step-by-step guide for setting up and configuring the entire Team Finder application in DigitalOcean and MongoDB Atlas.
 
-(Other hosting providers are available, this guide uses DigitalOcean as a nice balance between price and simplicity. The entire Team Finder should cost ~$12/month to run using this guide.)
+The front end of the website and the database can be hosted for free, so following this guide will let you set up a version of the app for ~$5 USD/month.
+
 
 # Getting started
 
