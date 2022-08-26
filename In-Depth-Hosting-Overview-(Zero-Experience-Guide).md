@@ -42,7 +42,7 @@ The following screenshots show how to host the UI using DigitalOcean, which is f
 
 ### Hosting The API (cost: \~$5/month)
 
-The API can be run from the `Dockerfile` as a Docker container, or manually built and run by `gradle` if you prefer. If you're unsure which to go with, running the API as a Docker container will probably be much easier to configure.
+The API can be run from the `Dockerfile` as a Docker container.
 
 It's very unlikely you'll find a way to host this for free, considering the API needs to process data from the UI, so there will be a cost to whoever is running the application.
 
