@@ -18,6 +18,39 @@ Make any changes you want to the UI (see [our quick guide to customising your Te
 
 # Creating the apps
 
+## Creating the DB
+
+### Create MongoDB Cluster
+
+To create a *free* MongoDB database you can use [MongoDB Atlas](https://www.mongodb.com/cloud/atlas/register). 
+
+Sign up to the website, and create a cluster on their free tier - in the pictures below, called 'shared':
+
+![image](https://user-images.githubusercontent.com/13312237/186912340-ab898489-2624-4042-8cac-4bbb21aa0c53.png)
+
+The cloud provider won't make an enormous difference, but the closer geographically your apps are hosted together (and to the users), the faster the site will run.
+
+![image](https://user-images.githubusercontent.com/13312237/186912364-11bd9e81-fe5f-4ab9-949a-c1cffcdf5f17.png)
+
+The lowest cluster tier MongoDB Atlas offers is the free 'M0 Sandbox', which runs with fairly minimal hardware. Luckily, the Team Finder is a very lightweight application, so this shouldn't have any real impact on your website.
+
+![image](https://user-images.githubusercontent.com/13312237/186912704-741051b4-65e3-48d0-94d4-77ab1dcc1366.png)
+
+Just make sure to confirm you're paying for the free tier when you click 'Create Cluster'!
+
+![image](https://user-images.githubusercontent.com/13312237/186912783-df368b8c-49b6-4b9a-8e90-4f3cfc318407.png)
+
+### Configuring The Cluster
+
+MongoDB Atlas limits who can access your database by their IP address. After you create your API, you'll need to come back and allow it access to the database.
+
+![image](https://user-images.githubusercontent.com/13312237/186913380-2c810ab2-acdf-4cef-a471-fef4195c2832.png)
+
+Once your database is set up, create your database ready for your API to connect later on:
+
+![image](https://user-images.githubusercontent.com/13312237/186913851-e10eca9d-04e9-408c-be24-310057e31a47.png)
+
+
 ## Creating the UI
 
 ### 1. Create App Resource
@@ -79,9 +112,11 @@ When the app has built, you can view your page! Only some of it will work - the 
 
 ### 1. Create App Resource
 
-![image](https://user-images.githubusercontent.com/13312237/185608175-01ad2e6d-3ead-4f39-9f8e-dbf6e4cb35de.png)
+We provide a Docker image of the API for you to use, to simplify setup slightly. Create a resource from Docker Hub, and use the repository `gamemakerstoolkit/team-finder`:
 
-'Edit Plan' to pick a cheaper option:
+![image](https://user-images.githubusercontent.com/13312237/186914218-56dded6a-8500-4262-a7f9-2e72b1c45ef5.png)
+
+By default, DigitalOcean will use a more powerful server for Web Service applications, so click 'Edit Plan' and pick a cheaper option:
 
 ![image](https://user-images.githubusercontent.com/13312237/185608542-316e6a18-bca8-4f04-b6ab-9ab9d59ab951.png)
 
@@ -89,25 +124,31 @@ Choose the most basic option, you don't need much:
 
 ![image](https://user-images.githubusercontent.com/13312237/185608573-ce4967ee-df97-4665-9572-23493db8f1ca.png)
 
-
-
 ### 2. Environment Variables
+
+TODO
+
 ### 3. App Info
+
+The App Info section shows you the setup of your app, including the randomly generated app name ('monkfish-app' in this picture). Click 'Edit' and rename it to something useful like 'team-finder-api':
+
+![image](https://user-images.githubusercontent.com/13312237/186914673-12cc5606-5891-4091-b2a9-5dda69313397.png)
+
+![image](https://user-images.githubusercontent.com/13312237/186914687-e0e87aa5-10f4-435c-9aa3-75cb204ab5b9.png)
+
+
 ### 4. Review
+
+There's no getting around the fact that the API will host money to host. Hopefully $5/month is enough that you/your community can make it work!
+
+![image](https://user-images.githubusercontent.com/13312237/186914837-dde4d615-8f31-45b0-8001-8d2a126903b7.png)
+
+If your monthly cost is higher than this, it's likely that you're on the wrong plan or using a more powerful server - go back to the Create Resource stage to amend this. You really don't need anything more powerful than the basic box, unless you're expecting a _huge_ amount of traffic (and you can always add more power to the machines after you've created them anyway!)
+
 ### 5. Take A Note
 
 URL to take back 
 
-
-## Creating the DB
-
-### 1. Create App Resource
-### 2. Environment Variables
-### 3. App Info
-### 4. Review
-### 5. Take A Note
-
-URL to take back 
 
 # Configuring the apps
 
