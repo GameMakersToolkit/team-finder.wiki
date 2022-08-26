@@ -8,6 +8,11 @@ It uses the following environment variables:
 
 ### Required
 - `VITE_API_URL` (e.g. `https://your-api.example.com`), used to make API requests for data to/from the API
+- `VITE_DISCORD_NAME` (e.g. 'GMTK'), the name of your Discord community to use on the site
+- `VITE_DISCORD_INVITE_URL` (e.g. `https://discord.gg/7Y7jsbEd`), the invite URL to show users who aren't in your server
+- `VITE_JAM_NAME` (e.g. 'GMTK Game Jam 2022'), the name of your event
+- `VITE_JAM_URL` (e.g. `https://itch.io/jam/gmtk-jam-2022`), the event URL for people to join
+
 
 ### Optional
 - `VITE_SENTRY_DSN`, used for UI monitoring if you have a Sentry.io account
