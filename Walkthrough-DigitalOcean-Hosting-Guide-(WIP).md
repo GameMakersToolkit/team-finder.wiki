@@ -49,9 +49,13 @@ Just make sure to confirm you're paying for the free tier when you click 'Create
 ### Configuring The Cluster
 You'll need to create a database and user - MongoDB Atlas will guide you through this. For simplicity, use a username/password to login. Make sure you take a note of these, as you'll need them later!
 
-MongoDB Atlas limits who can access your database by their IP address. After you create your API, you'll need to come back and allow it access to the database.
+MongoDB Atlas limits who can access your database by their IP address. DigitalOcean doesn't give you a single IP address for your apps, because they can change without warning.
 
-![image](https://user-images.githubusercontent.com/13312237/186913380-2c810ab2-acdf-4cef-a471-fef4195c2832.png)
+However, you can whitelist a larger block of IP addresses in order to try and limit your access to allow all DigitalOcean apps to access your database, without opening your database to the world. **This isn't a concrete solution, please contact the author of this page if this does not work for you.**
+
+Set your allowed IP address range to the CIDR `104.16.0.0/16` - if this doesn't work, try `104.0.0.0/8` instead. Ideally we don't want to allow access to any IP address, as this will make your database more vulnerable to outside attack.
+
+![image](https://user-images.githubusercontent.com/13312237/186925712-1e8c2803-a852-4380-a917-44a905d91e89.png)
 
 Once your database is set up, create your database ready for your API to connect later on:
 
